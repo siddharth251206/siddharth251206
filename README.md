@@ -12,12 +12,17 @@
   <a href="https://leetcode.com/u/siddharth2512/">LeetCode</a>
 </p>
 
-I started with web design. I still love getting the details of an interface right, but working on a client’s order platform got me interested in what happens behind the checkout button. What if two people buy the last item at once? What if the payment goes through and the response never arrives?
+I build **backend systems and full-stack applications**, with a focus on reliability and applied AI. At VaultStack AI, I worked on regulatory search and recommendation systems. I also independently designed and shipped a production platform that a US nursery uses to manage orders, payments and inventory.
 
-Those questions led me to **distributed systems, database transactions and reliability engineering**. I’m also interested in how to check an AI-generated answer against its sources.
+## Areas of interest
+
+- **Backend engineering & databases** — Designing APIs and transaction boundaries that keep data consistent when requests overlap, fail or get retried.
+- **Distributed systems & reliability** — Understanding how failures spread across services, tracing them through logs and metrics, and verifying that recovery actually worked.
+- **Applied AI & information retrieval** — Combining structured queries with semantic search, evaluating retrieval quality and tracing generated claims back to source documents.
+- **Full-stack product engineering** — Working directly with users to turn complex workflows into software they can navigate easily, especially when something goes wrong.
 
 > **Currently building · [ChaosPilot](https://siddharth-sheth.vercel.app/project/chaospilot)**<br>
-> I’m learning Go by building a control API and simulated order and payment services. I can trace requests across services and distinguish timeouts from explicit failures. Next I want to inject faults with Toxiproxy and measure how quickly Prometheus metrics reveal a problem.
+> I’m investigating how a slow payment service affects an order. I built a Go control API and two simulated services with request tracing and distinct error and timeout paths. Next, I’ll inject latency with Toxiproxy and use Prometheus to measure how long it takes to detect the slowdown.
 
 ## Engineering work
 
