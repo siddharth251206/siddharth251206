@@ -21,8 +21,11 @@ I build **backend systems and full-stack applications**, with a focus on reliabi
 - **Applied AI & information retrieval** — Combining structured queries with semantic search, evaluating retrieval quality and tracing generated claims back to source documents.
 - **Full-stack product engineering** — Working directly with users to turn complex workflows into software they can navigate easily, especially when something goes wrong.
 
-> **Currently building · [ChaosPilot](https://siddharth-sheth.vercel.app/project/chaospilot)**<br>
-> I’m investigating how a slow payment service affects an order. I built a Go control API and two simulated services with request tracing and distinct error and timeout paths. Next, I’ll inject latency with Toxiproxy and use Prometheus to measure how long it takes to detect the slowdown.
+> **[ChaosPilot v1.0](https://github.com/siddharth251206/ChaosPilot)** · [Case study](https://siddharth-sheth.vercel.app/project/chaospilot)
+>
+> In one lab run, all 275 orders succeeded. Checkout was still slow enough to trip the latency alert.
+>
+> I built ChaosPilot to trace failures like this across services. Go checks Prometheus metrics and groups alerts into incidents. A LangGraph investigator suggests a cause. Recovery needs a policy check and operator approval, then Go verifies it against fresh metrics.
 
 ## Engineering work
 
@@ -52,6 +55,8 @@ I build **backend systems and full-stack applications**, with a focus on reliabi
 
 ## Around campus
 
-I co-developed the [ACM NIT Surat](https://acmnitsurat.in/) and [DotSlash 10.0](https://hackatdotslash.co.in/) websites with Aayush Prasad. I maintain the chapter site and set up its GitHub Actions CI.
+**[ACM NIT Surat](https://acmnitsurat.in/)** · I designed the UI/UX for the entire site and actively maintain it. Most of my development time went into the leaderboard, team finder and admin panel. I also developed APIs, helped shape the backend architecture and set up CI with GitHub Actions.
+
+**[DotSlash 10.0](https://hackatdotslash.co.in/)** · Co-developed the website for ACM NIT Surat’s 30-hour national hackathon.
 
 As a **technical mentor for Genesis 2.0**, I help Track Nebula teams extract data from images, audio and text. We work through how to tell whether a mistake came from the input, preprocessing or the extraction model.
